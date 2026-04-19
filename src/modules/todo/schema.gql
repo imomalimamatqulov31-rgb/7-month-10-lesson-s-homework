@@ -1,0 +1,20 @@
+
+type Query {
+    todos: [Todo!]!
+}
+
+
+type Todo {
+    id: ID!
+    title: String!
+    description: String!
+}
+
+type Mutation {
+    addTodo(title: String!, description: String!): MutationResponse
+    deleteTodo(id: ID!): MutationResponse
+}
+type MutationResponse {
+    message: String!
+    status: Int!
+}

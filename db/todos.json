@@ -1,0 +1,17 @@
+[
+    {
+        "id": "1",
+        "title": "GraphQL o'rganish",
+        "description": "GraphQL haqida ma'lumot olish va uni o'rganish"
+    },
+    {
+        "id": "2",
+        "title": "Uyga vazifa bajarish",
+        "description": "GQL ga oid uyga vazifani bajarish"
+    },
+    {
+        "id": "3",
+        "title": "Musobaqada qatnashish",
+        "description": "Yugurish bo'yicha marafon"
+    }
+]
